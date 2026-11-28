@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 72,
+  "build": 73,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build72/NOVA-Roleplay-PC-Setup-1.0.0-build72.exe",
-  "sha256": "8ca6a2fffc1a69734256842f9699964441d264a4d65ea63d464b272e13e26dce",
-  "sizeBytes": 130433879,
-  "notes": "Preparacao da Data personalizada inclui dependencias DirectX oficiais para carregar autenticacao, HUD e menus. Preserva modelos, mundo, tuning, fisica, audio e verificacao do launcher oficial.",
-  "publishedAt": "2026-11-28T22:19:17.406Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build73/NOVA-Roleplay-PC-Setup-1.0.0-build73.exe",
+  "sha256": "618e89aa49d548db99432373135fc818802c9e47b49f4f335dadc8230495055d",
+  "sizeBytes": 130433878,
+  "notes": "Correção da reabertura do telefone pelo /cel após receber respostas atrasadas.",
+  "publishedAt": "2026-11-28T23:24:32.731Z"
 }
