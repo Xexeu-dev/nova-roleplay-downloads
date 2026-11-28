@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 71,
+  "build": 72,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build71/NOVA-Roleplay-PC-Setup-1.0.0-build71.exe",
-  "sha256": "c95ceed5e17e22b6abd45ec804849894506c0688e1736cf4268b9465a588e9b0",
-  "sizeBytes": 130433997,
-  "notes": "Correcoes de veiculos: RAM543 mais pesada e aceleracao reduzida; freios3x nos demais automoveis; /limite pessoal. Skins da org14 e integracoes existentes preservadas.",
-  "publishedAt": "2026-11-28T21:30:56.610Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build72/NOVA-Roleplay-PC-Setup-1.0.0-build72.exe",
+  "sha256": "8ca6a2fffc1a69734256842f9699964441d264a4d65ea63d464b272e13e26dce",
+  "sizeBytes": 130433879,
+  "notes": "Preparacao da Data personalizada inclui dependencias DirectX oficiais para carregar autenticacao, HUD e menus. Preserva modelos, mundo, tuning, fisica, audio e verificacao do launcher oficial.",
+  "publishedAt": "2026-11-28T22:19:17.406Z"
 }
