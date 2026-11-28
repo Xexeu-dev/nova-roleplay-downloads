@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 268,
+  "versionCode": 269,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build268/NOVA-ROLEPLAY-268.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build269/NOVA-ROLEPLAY-269.apk",
   "sizeBytes": 88291744,
-  "sha256": "f965af79e42cbfc3e7a3ce733f8f76bec7c5511a48772cf87d5f4988d30fd6ca",
+  "sha256": "dcaa887a1afa2750ce547ebe54049e11f152abfe14c1d58d2c1e688537dbc5b4",
   "mandatory": false,
-  "notes": "RAM543 com maior aderencia em curvas e freios3x, em ARM32 e ARM64. Mantem500km/h, massa6500kg, tunagens, sons e os demais veiculos.",
-  "publishedAt": "2026-11-28T08:21:50.287Z",
+  "notes": "RAM543 mais pesada e aceleracao reduzida, freios3x nos demais automoveis e limitador pessoal /limite, nas duas arquiteturas. Sons, HUDs, menus e motores preservados.",
+  "publishedAt": "2026-11-28T21:33:54.605Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build268",
-  "githubAssetName": "NOVA-ROLEPLAY-268.apk"
+  "githubTag": "v4.2-build269",
+  "githubAssetName": "NOVA-ROLEPLAY-269.apk"
 }
