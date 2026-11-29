@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 73,
+  "build": 74,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build73/NOVA-Roleplay-PC-Setup-1.0.0-build73.exe",
-  "sha256": "618e89aa49d548db99432373135fc818802c9e47b49f4f335dadc8230495055d",
-  "sizeBytes": 130433878,
-  "notes": "Correção da reabertura do telefone pelo /cel após receber respostas atrasadas.",
-  "publishedAt": "2026-11-28T23:24:32.731Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build74/NOVA-Roleplay-PC-Setup-1.0.0-build74.exe",
+  "sha256": "4f7242e32d6bf849fa0f93ee8b0e604ed7c15c5c18ddc26d8c3441e65f93196d",
+  "sizeBytes": 130434017,
+  "notes": "Preservar a interface atualizada da Data ao iniciar o jogo e usar a interface incorporada somente quando ausente.",
+  "publishedAt": "2026-11-29T06:56:58.620Z"
 }
