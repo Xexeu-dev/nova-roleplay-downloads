@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 273,
+  "versionCode": 274,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build273/NOVA-ROLEPLAY-273.apk",
-  "sizeBytes": 91564648,
-  "sha256": "148ef41ef619aedb0fe91c73090ca0836918d21da46eb6d5b2ade785429eb71f",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build274/NOVA-ROLEPLAY-274.apk",
+  "sizeBytes": 95824488,
+  "sha256": "522b6a691a1d94250c1b431b2b38b6f3953824c6e36d4086eb1aa11937cb9cb3",
   "mandatory": false,
-  "notes": "Concessionária HTML, HUD de foto e saída de música posicional no Android 32 e 64 bits.",
-  "publishedAt": "2026-11-30T14:47:10.374Z",
+  "notes": "Concession?ria com imagens dos modelos modificados corretos e maior resolu??o.",
+  "publishedAt": "2026-11-30T15:18:19.857Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build273",
-  "githubAssetName": "NOVA-ROLEPLAY-273.apk"
+  "githubTag": "v4.2-build274",
+  "githubAssetName": "NOVA-ROLEPLAY-274.apk"
 }
