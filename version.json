@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 271,
+  "versionCode": 272,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build271/NOVA-ROLEPLAY-271.apk",
-  "sizeBytes": 88295987,
-  "sha256": "5f49caa7b97531c918ba964dcdf22283e529419eca1584c6c619808c0e2a60ac",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build272/NOVA-ROLEPLAY-272.apk",
+  "sizeBytes": 88300230,
+  "sha256": "332849192fc923481e7193ae7663992c26235ed234c9eebfbc0f7654e9f85a31",
   "mandatory": false,
-  "notes": "Garagem HTML com prévias dos veículos para Android 32 e 64 bits.",
-  "publishedAt": "2026-11-30T09:03:03.076Z",
+  "notes": "Concessionária HTML, HUD de foto e saída de música posicional no Android 32 e 64 bits.",
+  "publishedAt": "2026-11-30T14:05:25.658Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build271",
-  "githubAssetName": "NOVA-ROLEPLAY-271.apk"
+  "githubTag": "v4.2-build272",
+  "githubAssetName": "NOVA-ROLEPLAY-272.apk"
 }
