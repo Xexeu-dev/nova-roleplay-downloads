@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 77,
+  "build": 78,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build77/NOVA-Roleplay-PC-Setup-1.0.0-build77.exe",
-  "sha256": "d16b8fbe493150dbdf6b284316e10fa8743567f6f89d9faf16a30aea4fde3c56",
-  "sizeBytes": 133623664,
-  "notes": "Concessionária com abertura por H ou /conce, prévias locais e fundo azul-escuro.",
-  "publishedAt": "2026-11-30T14:47:01.304Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build78/NOVA-Roleplay-PC-Setup-1.0.0-build78.exe",
+  "sha256": "cb14ccff397a15c2a7b05adb09427d539eb34fda73252a7407723b78a41ad49e",
+  "sizeBytes": 168489512,
+  "notes": "Corrige as imagens da concessionária com os modelos modificados da Nova em maior resolução.",
+  "publishedAt": "2026-11-30T15:17:59.470Z"
 }
