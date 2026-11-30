@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 270,
+  "versionCode": 271,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build270/NOVA-ROLEPLAY-270.apk",
-  "sizeBytes": 88295840,
-  "sha256": "4a2f931dbbc59ec7d8d27b89e67edc7770983699da6d9507bbaa8b65fd5ad4f6",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build271/NOVA-ROLEPLAY-271.apk",
+  "sizeBytes": 88295987,
+  "sha256": "5f49caa7b97531c918ba964dcdf22283e529419eca1584c6c619808c0e2a60ac",
   "mandatory": false,
-  "notes": "Autopiloto nativo pela rota do GPS em Android32/64. Motores, audio aprovado, skins, veiculos, HUDs e menus existentes preservados.",
-  "publishedAt": "2026-11-29T22:54:35.350Z",
+  "notes": "Garagem HTML com prévias dos veículos para Android 32 e 64 bits.",
+  "publishedAt": "2026-11-30T09:03:03.076Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build270",
-  "githubAssetName": "NOVA-ROLEPLAY-270.apk"
+  "githubTag": "v4.2-build271",
+  "githubAssetName": "NOVA-ROLEPLAY-271.apk"
 }
