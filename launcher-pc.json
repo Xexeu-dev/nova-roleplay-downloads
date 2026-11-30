@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 79,
+  "build": 80,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build79/NOVA-Roleplay-PC-Setup-1.0.0-build79.exe",
-  "sha256": "58d8894379b06ebb53905a283513ffda39c42a6afe97f9765f088b7e391eb255",
-  "sizeBytes": 193120022,
-  "notes": "Garagem com fundo azul-escuro opaco e prévias locais dos veículos.",
-  "publishedAt": "2026-11-30T20:45:36.443Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build80/NOVA-Roleplay-PC-Setup-1.0.0-build80.exe",
+  "sha256": "940d18b070cfe42e03d3f5bc506f00d4fc8873d6565641039bc3f0391d695ee9",
+  "sizeBytes": 193119296,
+  "notes": "Correção da integração de entrada ao usar outra Data; preserva o telefone atualizado e os mods pessoais.",
+  "publishedAt": "2026-11-30T22:25:35.361Z"
 }
