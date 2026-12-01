@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 275,
+  "versionCode": 276,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build275/NOVA-ROLEPLAY-275.apk",
-  "sizeBytes": 120992466,
-  "sha256": "6e3eeba3ab15dc3c985798cd9724ca4b4d254e8e5ab8ac4d532531a0486d82da",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build276/NOVA-ROLEPLAY-276-AUTOPILOT90.apk",
+  "sizeBytes": 121000658,
+  "sha256": "71ea1648e618fb5961fb224c25076c7813026fa59aa9958167e5451331c0ca18",
   "mandatory": false,
-  "notes": "Garagem com fundo azul-escuro opaco e prévias locais dos veículos.",
-  "publishedAt": "2026-11-30T20:45:27.816Z",
+  "notes": "Autopiloto com cruzeiro de 90 km/h; camera do telefone com HUD oculto, zoom persistente e VOIP durante o uso; carros de exposicao imoveis. Inclui o modo pessoal de audio /liveon. Android ARM32 e ARM64.",
+  "publishedAt": "2026-12-01T08:22:36.863Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build275",
-  "githubAssetName": "NOVA-ROLEPLAY-275.apk"
+  "githubTag": "v4.2-build276",
+  "githubAssetName": "NOVA-ROLEPLAY-276-AUTOPILOT90.apk"
 }
