@@ -3,7 +3,7 @@
   "versionCode": 276,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build276/NOVA-ROLEPLAY-276-AUTOPILOT90.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build276/NOVA-ROLEPLAY-276.apk",
   "sizeBytes": 121000658,
   "sha256": "71ea1648e618fb5961fb224c25076c7813026fa59aa9958167e5451331c0ca18",
   "mandatory": false,
@@ -12,5 +12,5 @@
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
   "githubTag": "v4.2-build276",
-  "githubAssetName": "NOVA-ROLEPLAY-276-AUTOPILOT90.apk"
+  "githubAssetName": "NOVA-ROLEPLAY-276.apk"
 }
