@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 276,
+  "versionCode": 277,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build276/NOVA-ROLEPLAY-276.apk",
-  "sizeBytes": 121000658,
-  "sha256": "71ea1648e618fb5961fb224c25076c7813026fa59aa9958167e5451331c0ca18",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build277/NOVA-ROLEPLAY-277.apk",
+  "sizeBytes": 135230218,
+  "sha256": "108a3f072cc7f9a1f98238fae6daa64b0fb6734c065b8f193689bd953d0f2270",
   "mandatory": false,
-  "notes": "Autopiloto com cruzeiro de 90 km/h; camera do telefone com HUD oculto, zoom persistente e VOIP durante o uso; carros de exposicao imoveis. Inclui o modo pessoal de audio /liveon. Android ARM32 e ARM64.",
-  "publishedAt": "2026-12-01T08:22:36.863Z",
+  "notes": "Importação de Data personalizada com cenário do jogador e modelos oficiais. Corrige o banco de interface incompleto e a verificação da Data ao tocar em Jogar.",
+  "publishedAt": "2026-12-03T01:17:40.649Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build276",
-  "githubAssetName": "NOVA-ROLEPLAY-276.apk"
+  "githubTag": "v4.2-build277",
+  "githubAssetName": "NOVA-ROLEPLAY-277.apk"
 }
