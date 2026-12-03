@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 277,
+  "versionCode": 278,
   "versionName": "4.2",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build277/NOVA-ROLEPLAY-277.apk",
-  "sizeBytes": 135230218,
-  "sha256": "108a3f072cc7f9a1f98238fae6daa64b0fb6734c065b8f193689bd953d0f2270",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.2-build278/NOVA-ROLEPLAY-278.apk",
+  "sizeBytes": 135238410,
+  "sha256": "c4c61d3f03a6d0c1446ebff5ae8688e046359fe15e5d11cebf7966abeef0dff5",
   "mandatory": false,
-  "notes": "Importação de Data personalizada com cenário do jogador e modelos oficiais. Corrige o banco de interface incompleto e a verificação da Data ao tocar em Jogar.",
-  "publishedAt": "2026-12-03T01:17:40.649Z",
+  "notes": "Correções de hospital, estabilidade da R1 e RAM, frenagem do autopiloto em curvas e tuning para motos com escolha de motor. Motores SA-MP de 32 e 64 bits atualizados, demais bibliotecas e modelos preservados.",
+  "publishedAt": "2026-12-03T08:07:49.870Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.2-build277",
-  "githubAssetName": "NOVA-ROLEPLAY-277.apk"
+  "githubTag": "v4.2-build278",
+  "githubAssetName": "NOVA-ROLEPLAY-278.apk"
 }
