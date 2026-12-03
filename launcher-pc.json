@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 81,
+  "build": 82,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build81/NOVA-Roleplay-PC-Setup-1.0.0-build81.exe",
-  "sha256": "3d1d8320d4eb0e25523cae37e6c301f3ff172b385e7e52ec754ddca882eea3f0",
-  "sizeBytes": 193121745,
-  "notes": "Verificação dos modelos oficiais ao entrar e reconectar, inclusive com uma Data personalizada.",
-  "publishedAt": "2026-12-02T22:52:13.033Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build82/NOVA-Roleplay-PC-Setup-1.0.0-build82.exe",
+  "sha256": "206e23b1da38a06b262654f8034eb29c8dcd1d3a10a24eb4d490068e3bad2eb9",
+  "sizeBytes": 193125753,
+  "notes": "Correções da R1, RAM, autopiloto em curvas e hospital. Tuning para motos e escolha de motor, mantendo os demais recursos e modelos oficiais.",
+  "publishedAt": "2026-12-03T08:02:33.635Z"
 }
