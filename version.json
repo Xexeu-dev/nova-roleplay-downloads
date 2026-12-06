@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 280,
+  "versionCode": 281,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build280/NOVA-ROLEPLAY-280.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build281/NOVA-ROLEPLAY-281.apk",
   "sizeBytes": 135242506,
-  "sha256": "4f924031024c2513394ebac41c2dd9f3cf4ecd1c0435c1672430fb6049ed49e5",
+  "sha256": "39f8883af580d62780693322ec24bd2b2d8f0631ccb20a96ae88910bdc226559",
   "mandatory": false,
-  "notes": "Nova Roleplay4.3: aviso de avaliação ao abrir, com Avaliar agora e Deixar pra depois. Data65 e motores32/64bits preservados; a atualização reaproveita a Data existente.",
-  "publishedAt": "2026-12-03T11:23:35.828Z",
+  "notes": "Controles do mobilador: aceleracao, frenagem, strafe e troca de armas. Resposta mais leve do movimento mirando. Novos avisos animados de patrocinador e tranca. Motores de 32 e 64 bits atualizados, Data e modelos preservados.",
+  "publishedAt": "2026-12-06T10:02:44.674Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build280",
-  "githubAssetName": "NOVA-ROLEPLAY-280.apk"
+  "githubTag": "v4.3-build281",
+  "githubAssetName": "NOVA-ROLEPLAY-281.apk"
 }
