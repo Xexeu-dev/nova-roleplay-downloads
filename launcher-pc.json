@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 83,
+  "build": 84,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build83/NOVA-Roleplay-PC-Setup-1.0.0-build83.exe",
-  "sha256": "8c5e9a84010daf07090b30fb38c4bc96241a20452cb19bf01c6ed4104e3039ce",
-  "sizeBytes": 193127504,
-  "notes": "Aviso de avaliação ao abrir o launcher, com Avaliar agora e Deixar pra depois. Modelos, menus, física e Data preservados.",
-  "publishedAt": "2026-12-03T11:20:41.442Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build84/NOVA-Roleplay-PC-Setup-1.0.0-build84.exe",
+  "sha256": "b1a7c5271848dc27354a719fa733c9be0e04dcc9431fb2614d6eab9f9bf44c80",
+  "sizeBytes": 193128614,
+  "notes": "Correcoes ao fechar e abrir o jogo novamente, protecao contra duas inicializacoes simultaneas e diagnosticos mais precisos. Integracao FastConnect segura para Data personalizada. Modelos, menus e fisicas preservados.",
+  "publishedAt": "2026-12-06T03:38:20.319Z"
 }
