@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 86,
+  "build": 87,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build86/NOVA-Roleplay-PC-Setup-1.0.0-build86.exe",
-  "sha256": "d587ae51a82e6644cfb0c530c9d697233d39a63c5baa1e2b64a0423145593ce9",
-  "sizeBytes": 193138443,
-  "notes": "Corrige o porta-malas invisivel apos abrir garagem ou concessionaria e restaura o fechamento por Esc. Demais arquivos preservados.",
-  "publishedAt": "2026-12-07T03:07:11.581Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build87/NOVA-Roleplay-PC-Setup-1.0.0-build87.exe",
+  "sha256": "d000b90c4a6cc7201f6768a2f16dbdd12ad9efd24ee027f2f12955caa8ec5f73",
+  "sizeBytes": 193948132,
+  "notes": "Banco do telefone com boletos de IPVA, multas e IPTU atrasado, categorias e debito automatico. Modificacoes fora desse sistema preservadas.",
+  "publishedAt": "2026-12-07T12:57:02.880Z"
 }
