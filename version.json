@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 284,
+  "versionCode": 285,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build284/NOVA-ROLEPLAY-284.apk",
-  "sizeBytes": 138477095,
-  "sha256": "894f7222baf51d54a81aa88ee3eda78cf87fc53700d66c0f3c54a23dddbb5a67",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build285/NOVA-ROLEPLAY-285.apk",
+  "sizeBytes": 138735342,
+  "sha256": "46f1d12a2ff7e4e5b59ba78dcc9acfa3daa907cbfcd7c7a955ffc982a92c4dea",
   "mandatory": false,
-  "notes": "Banco do telefone com boletos de IPVA, multas e IPTU atrasado e debito automatico. Ajusta a mira do mobilador a direcao da camera em ARM32/ARM64. Data e demais mods preservados.",
-  "publishedAt": "2026-12-07T12:57:01.979Z",
+  "notes": "Mira orientada pela camera no touch e mobilador. VOIP por clique com limite de7segundos, cancelamento de eco e filtragem de audio. Correcoes ARM32/ARM64; Data e demais mods preservados.",
+  "publishedAt": "2026-12-07T23:25:44.021Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build284",
-  "githubAssetName": "NOVA-ROLEPLAY-284.apk"
+  "githubTag": "v4.3-build285",
+  "githubAssetName": "NOVA-ROLEPLAY-285.apk"
 }
