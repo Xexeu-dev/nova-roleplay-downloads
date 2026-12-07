@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 283,
+  "versionCode": 284,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build283/NOVA-ROLEPLAY-283.apk",
-  "sizeBytes": 135254850,
-  "sha256": "325ed243b09ff55e3bc991ec50fedbb612c5c59e0449802692eb734e8da1411e",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build284/NOVA-ROLEPLAY-284.apk",
+  "sizeBytes": 138477095,
+  "sha256": "894f7222baf51d54a81aa88ee3eda78cf87fc53700d66c0f3c54a23dddbb5a67",
   "mandatory": false,
-  "notes": "Corrige o porta-malas invisivel e a sincronizacao de musica ao chegar perto de veiculos em decoders sem busca direta. Correcao aplicada em32/64 bits; demais mods e Data preservados.",
-  "publishedAt": "2026-12-07T03:10:55.554Z",
+  "notes": "Banco do telefone com boletos de IPVA, multas e IPTU atrasado e debito automatico. Ajusta a mira do mobilador a direcao da camera em ARM32/ARM64. Data e demais mods preservados.",
+  "publishedAt": "2026-12-07T12:57:01.979Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build283",
-  "githubAssetName": "NOVA-ROLEPLAY-283.apk"
+  "githubTag": "v4.3-build284",
+  "githubAssetName": "NOVA-ROLEPLAY-284.apk"
 }
