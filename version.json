@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 282,
+  "versionCode": 283,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build282/NOVA-ROLEPLAY-282.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build283/NOVA-ROLEPLAY-283.apk",
   "sizeBytes": 135254850,
-  "sha256": "70dae683020ca32bab142b8300f1888bc9c9c89cb2dd2a31177279a9957220eb",
+  "sha256": "325ed243b09ff55e3bc991ec50fedbb612c5c59e0449802692eb734e8da1411e",
   "mandatory": false,
-  "notes": "Botao de teste de veiculos na concessionaria e imagem da comunidade acima do nick, ocultada ao jogar. Motores32/64 e demais arquivos da Data preservados.",
-  "publishedAt": "2026-12-06T23:38:09.473Z",
+  "notes": "Corrige o porta-malas invisivel e a sincronizacao de musica ao chegar perto de veiculos em decoders sem busca direta. Correcao aplicada em32/64 bits; demais mods e Data preservados.",
+  "publishedAt": "2026-12-07T03:10:55.554Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build282",
-  "githubAssetName": "NOVA-ROLEPLAY-282.apk"
+  "githubTag": "v4.3-build283",
+  "githubAssetName": "NOVA-ROLEPLAY-283.apk"
 }
