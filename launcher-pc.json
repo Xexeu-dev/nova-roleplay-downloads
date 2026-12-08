@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 87,
+  "build": 88,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build87/NOVA-Roleplay-PC-Setup-1.0.0-build87.exe",
-  "sha256": "d000b90c4a6cc7201f6768a2f16dbdd12ad9efd24ee027f2f12955caa8ec5f73",
-  "sizeBytes": 193948132,
-  "notes": "Banco do telefone com boletos de IPVA, multas e IPTU atrasado, categorias e debito automatico. Modificacoes fora desse sistema preservadas.",
-  "publishedAt": "2026-12-07T12:57:02.880Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build88/NOVA-Roleplay-PC-Setup-1.0.0-build88.exe",
+  "sha256": "a10d2087fb5cb58f510d8a9da88db95ac45091c3e75e7e02509320362fa9fb10",
+  "sizeBytes": 193919466,
+  "notes": "Atualiza as imagens reais dos novos veiculos na concessionaria e garagem. Van Mercado Livre no Topfun459 e MAN TGL456 com 2000 kg. Demais menus e mods preservados.",
+  "publishedAt": "2026-12-08T17:45:21.922Z"
 }
