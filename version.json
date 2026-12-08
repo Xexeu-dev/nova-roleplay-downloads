@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 286,
+  "versionCode": 287,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build286/NOVA-ROLEPLAY-286.apk",
-  "sizeBytes": 138735342,
-  "sha256": "2edb8701b16af70e55933036e869e37b8260611103fd2fc3e28443ec60630649",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build287/NOVA-ROLEPLAY-287.apk",
+  "sizeBytes": 138739438,
+  "sha256": "074160f9c01ab8e24d3d985c4a6baad2362d3b2c9a74f2f029b21e9901679a10",
   "mandatory": false,
-  "notes": "Corrigido o mouse suspenso no mobilador: atirar e mirar deixam de gerar cliques no analogico da HUD. Camera permanece livre durante o tiro; cliques dos menus e controles por toque preservados. Data mantida.",
-  "publishedAt": "2026-12-08T08:20:55.205Z",
+  "notes": "Carregamento de mapas com filas e processamento apenas dos objetos ativos no Android ARM32/ARM64. Previas de modelos distribuidas entre frames. Compatibilidade mantida com o servidor, PC, HUD e Data atual.",
+  "publishedAt": "2026-12-08T10:43:28.911Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build286",
-  "githubAssetName": "NOVA-ROLEPLAY-286.apk"
+  "githubTag": "v4.3-build287",
+  "githubAssetName": "NOVA-ROLEPLAY-287.apk"
 }
