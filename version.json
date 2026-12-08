@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 285,
+  "versionCode": 286,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build285/NOVA-ROLEPLAY-285.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build286/NOVA-ROLEPLAY-286.apk",
   "sizeBytes": 138735342,
-  "sha256": "46f1d12a2ff7e4e5b59ba78dcc9acfa3daa907cbfcd7c7a955ffc982a92c4dea",
+  "sha256": "2edb8701b16af70e55933036e869e37b8260611103fd2fc3e28443ec60630649",
   "mandatory": false,
-  "notes": "Mira orientada pela camera no touch e mobilador. VOIP por clique com limite de7segundos, cancelamento de eco e filtragem de audio. Correcoes ARM32/ARM64; Data e demais mods preservados.",
-  "publishedAt": "2026-12-07T23:25:44.021Z",
+  "notes": "Corrigido o mouse suspenso no mobilador: atirar e mirar deixam de gerar cliques no analogico da HUD. Camera permanece livre durante o tiro; cliques dos menus e controles por toque preservados. Data mantida.",
+  "publishedAt": "2026-12-08T08:20:55.205Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build285",
-  "githubAssetName": "NOVA-ROLEPLAY-285.apk"
+  "githubTag": "v4.3-build286",
+  "githubAssetName": "NOVA-ROLEPLAY-286.apk"
 }
