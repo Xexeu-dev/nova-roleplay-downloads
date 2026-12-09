@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 290,
+  "versionCode": 291,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build290/NOVA-ROLEPLAY-290.apk",
-  "sizeBytes": 137244342,
-  "sha256": "e17bce7aeae5446fa06f80be82579dabc817a30f5b1a552c686c42d41c8efd11",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build291/NOVA-ROLEPLAY-291.apk",
+  "sizeBytes": 137662134,
+  "sha256": "3bc0ad421c65f760f3325b7ed0116e60024644777bfa049f058a57009754d1da",
   "mandatory": false,
-  "notes": "Integra a delegacia ROTA, seus modelos, texturas e colisoes. Atualizacao do APK sem baixar a Data inteira; demais sistemas preservados.",
-  "publishedAt": "2026-12-09T04:02:01.281Z",
+  "notes": "Integra a delegacia BOPE, seus modelos, texturas e colisoes. Atualizacao do APK sem baixar a Data inteira; demais sistemas preservados.",
+  "publishedAt": "2026-12-09T16:03:06.936Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build290",
-  "githubAssetName": "NOVA-ROLEPLAY-290.apk"
+  "githubTag": "v4.3-build291",
+  "githubAssetName": "NOVA-ROLEPLAY-291.apk"
 }
