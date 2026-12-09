@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 88,
+  "build": 89,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build88/NOVA-Roleplay-PC-Setup-1.0.0-build88.exe",
-  "sha256": "a10d2087fb5cb58f510d8a9da88db95ac45091c3e75e7e02509320362fa9fb10",
-  "sizeBytes": 193919466,
-  "notes": "Atualiza as imagens reais dos novos veiculos na concessionaria e garagem. Van Mercado Livre no Topfun459 e MAN TGL456 com 2000 kg. Demais menus e mods preservados.",
-  "publishedAt": "2026-12-08T17:45:21.922Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build89/NOVA-Roleplay-PC-Setup-1.0.0-build89.exe",
+  "sha256": "ea5c10a9c2cf8d1c299f313529836d342363e4ad0bc7f52bce1ddda674cb38f8",
+  "sizeBytes": 193910023,
+  "notes": "Atualiza os links oficiais do TikTok e YouTube e remove a imagem acima de Jogar. Data e demais funcionalidades preservadas.",
+  "publishedAt": "2026-12-09T00:56:30.899Z"
 }
