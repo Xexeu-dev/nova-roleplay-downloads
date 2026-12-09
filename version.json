@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 289,
+  "versionCode": 290,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build289/NOVA-ROLEPLAY-289.apk",
-  "sizeBytes": 138702518,
-  "sha256": "2f08592d6cd4507925efbe7e394e6110558d2355e74b43acf35a08e61d749fc6",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build290/NOVA-ROLEPLAY-290.apk",
+  "sizeBytes": 137244342,
+  "sha256": "e17bce7aeae5446fa06f80be82579dabc817a30f5b1a552c686c42d41c8efd11",
   "mandatory": false,
-  "notes": "Atualiza os links oficiais do TikTok e YouTube e remove a imagem acima de Jogar. Data e bibliotecas do jogo preservadas.",
-  "publishedAt": "2026-12-09T01:00:52.211Z",
+  "notes": "Integra a delegacia ROTA, seus modelos, texturas e colisoes. Atualizacao do APK sem baixar a Data inteira; demais sistemas preservados.",
+  "publishedAt": "2026-12-09T04:02:01.281Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build289",
-  "githubAssetName": "NOVA-ROLEPLAY-289.apk"
+  "githubTag": "v4.3-build290",
+  "githubAssetName": "NOVA-ROLEPLAY-290.apk"
 }
