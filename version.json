@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 291,
-  "versionName": "4.3",
-  "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build291/NOVA-ROLEPLAY-291.apk",
-  "sizeBytes": 137662134,
-  "sha256": "3bc0ad421c65f760f3325b7ed0116e60024644777bfa049f058a57009754d1da",
-  "mandatory": false,
-  "notes": "Integra a delegacia BOPE, seus modelos, texturas e colisoes. Atualizacao do APK sem baixar a Data inteira; demais sistemas preservados.",
-  "publishedAt": "2026-12-09T16:03:06.936Z",
+  "versionCode": 292,
+  "versionName": "4.4",
+  "minimumVersionName": "4.4",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build292/NOVA-ROLEPLAY-292.apk",
+  "sizeBytes": 137666230,
+  "sha256": "9a064108d3dc4f9ef1b3c321c793440bb120bbeca7e087ce789a02d097d41605",
+  "mandatory": true,
+  "notes": "Versao 4.4 obrigatoria: mira do mobilador, textos proximos e verificacao da Data instalada com download somente dos arquivos alterados.",
+  "publishedAt": "2026-12-09T16:36:24.553Z",
   "minimumVersionCode": 197,
-  "minVersionName": "4.2",
-  "githubTag": "v4.3-build291",
-  "githubAssetName": "NOVA-ROLEPLAY-291.apk"
+  "minVersionName": "4.4",
+  "githubTag": "v4.4-build292",
+  "githubAssetName": "NOVA-ROLEPLAY-292.apk"
 }
