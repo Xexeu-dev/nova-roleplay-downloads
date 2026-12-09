@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 288,
+  "versionCode": 289,
   "versionName": "4.3",
   "minimumVersionName": "4.2",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build288/NOVA-ROLEPLAY-288.apk",
-  "sizeBytes": 138714862,
-  "sha256": "bc8d5100779445f7a3d3d4b1fbe02dd1630bdf3aeb1fafa424104691fb082f4f",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.3-build289/NOVA-ROLEPLAY-289.apk",
+  "sizeBytes": 138702518,
+  "sha256": "2f08592d6cd4507925efbe7e394e6110558d2355e74b43acf35a08e61d749fc6",
   "mandatory": false,
-  "notes": "Ajusta dano de PC para mobile: Desert 30 e M4 6; evita eventos duplicados de tiro e recupera a origem de disparos remotos quando falta o ponto da arma. Atualiza previas reais dos novos veiculos. Data incremental; assinatura oficial e demais mods preservados.",
-  "publishedAt": "2026-12-08T17:47:10.674Z",
+  "notes": "Atualiza os links oficiais do TikTok e YouTube e remove a imagem acima de Jogar. Data e bibliotecas do jogo preservadas.",
+  "publishedAt": "2026-12-09T01:00:52.211Z",
   "minimumVersionCode": 197,
   "minVersionName": "4.2",
-  "githubTag": "v4.3-build288",
-  "githubAssetName": "NOVA-ROLEPLAY-288.apk"
+  "githubTag": "v4.3-build289",
+  "githubAssetName": "NOVA-ROLEPLAY-289.apk"
 }
