@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 293,
+  "versionCode": 294,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build293/NOVA-ROLEPLAY-293.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build294/NOVA-ROLEPLAY-294.apk",
   "sizeBytes": 137916086,
-  "sha256": "5d3888c30d5cbc78df97002c2fc77f14784794f0f2fc57c2bf77b8bda3a17de0",
+  "sha256": "1e237f35776c8ab85753b61cd59c0974fd5f625894b1b75ba7cc82cac0ae9263",
   "mandatory": true,
-  "notes": "Mansao STYLE_k: novos modelos, texturas e colisao. Demais mapas, veiculos e controles preservados. Data incremental, sem nova transferencia completa.",
-  "publishedAt": "2026-12-10T14:30:29.534Z",
+  "notes": "Corrige identificacao e envio de musicas de ate35MB com retomada em falhas temporarias. Bibliotecas, mapas, veiculos e Data preservados.",
+  "publishedAt": "2026-12-10T15:03:16.838Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build293",
-  "githubAssetName": "NOVA-ROLEPLAY-293.apk"
+  "githubTag": "v4.4-build294",
+  "githubAssetName": "NOVA-ROLEPLAY-294.apk"
 }
