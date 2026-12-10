@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 89,
+  "build": 90,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build89/NOVA-Roleplay-PC-Setup-1.0.0-build89.exe",
-  "sha256": "ea5c10a9c2cf8d1c299f313529836d342363e4ad0bc7f52bce1ddda674cb38f8",
-  "sizeBytes": 193910023,
-  "notes": "Atualiza os links oficiais do TikTok e YouTube e remove a imagem acima de Jogar. Data e demais funcionalidades preservadas.",
-  "publishedAt": "2026-12-09T00:56:30.899Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build90/NOVA-Roleplay-PC-Setup-1.0.0-build90.exe",
+  "sha256": "913dfdeaa6ee01840fc3f81bfab8006b822ae2399a591a2cc22062114a924cb4",
+  "sizeBytes": 193910260,
+  "notes": "Corrige inicializacao em Data personalizada com idioma ausente, preservando traducoes existentes e graficos. Perfis de memoria 1,2 e4GB, padrao4GB, com limite real do GTA32bits. Recupera dano apos desamarrar. Compatibilidade Mod Loader0.3.10 na DataPC148.",
+  "publishedAt": "2026-12-10T18:24:11.040Z"
 }
