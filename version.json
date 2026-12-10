@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 294,
+  "versionCode": 295,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build294/NOVA-ROLEPLAY-294.apk",
-  "sizeBytes": 137916086,
-  "sha256": "1e237f35776c8ab85753b61cd59c0974fd5f625894b1b75ba7cc82cac0ae9263",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build295/NOVA-ROLEPLAY-295.apk",
+  "sizeBytes": 137920182,
+  "sha256": "7d4510ce986659f6ec1f8cd8fcd7f65f1d7896c53d7afc11d16f02529580aab2",
   "mandatory": true,
-  "notes": "Corrige identificacao e envio de musicas de ate35MB com retomada em falhas temporarias. Bibliotecas, mapas, veiculos e Data preservados.",
-  "publishedAt": "2026-12-10T15:03:16.838Z",
+  "notes": "Corrige crash ao carregar colisao embutida de objetos no Android, incluindo a falha repetida dos relatorios do JHNN_ZY. Protege ordenacao de LODs e recupera dano apos destravar controles. Data, modelos, graficos, musicas e assinatura oficial preservados; sem baixar a Data inteira.",
+  "publishedAt": "2026-12-10T19:57:31.273Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build294",
-  "githubAssetName": "NOVA-ROLEPLAY-294.apk"
+  "githubTag": "v4.4-build295",
+  "githubAssetName": "NOVA-ROLEPLAY-295.apk"
 }
