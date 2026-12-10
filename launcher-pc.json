@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 90,
+  "build": 91,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build90/NOVA-Roleplay-PC-Setup-1.0.0-build90.exe",
-  "sha256": "913dfdeaa6ee01840fc3f81bfab8006b822ae2399a591a2cc22062114a924cb4",
-  "sizeBytes": 193910260,
-  "notes": "Corrige inicializacao em Data personalizada com idioma ausente, preservando traducoes existentes e graficos. Perfis de memoria 1,2 e4GB, padrao4GB, com limite real do GTA32bits. Recupera dano apos desamarrar. Compatibilidade Mod Loader0.3.10 na DataPC148.",
-  "publishedAt": "2026-12-10T18:24:11.040Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build91/NOVA-Roleplay-PC-Setup-1.0.0-build91.exe",
+  "sha256": "de7e565983465c7f8ceb6c4502e5d8f9a514412956176d60da5c41697f0a42ee",
+  "sizeBytes": 191952979,
+  "notes": "Novos perfis de veiculos e imagens do documento/IPVA. Preserva correcao da Data realista, idioma, Mod Loader0.3.10 e perfis de memoria1,2 e4GB da versao90.",
+  "publishedAt": "2026-12-10T20:33:46.272Z"
 }
