@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 297,
+  "versionCode": 298,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build297/NOVA-ROLEPLAY-297.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build298/NOVA-ROLEPLAY-298.apk",
   "sizeBytes": 138383030,
-  "sha256": "6cb1a1d0a028ffee6b241e45a9187259cbb2cabbce83b82327a523fa110ae157",
+  "sha256": "3290a329e16dcca83bfba7f3b0cf19db4b33236ff8e2d0bd941e7c8438015491",
   "mandatory": true,
-  "notes": "Base do Exercito: modelos otimizados, texturas camufladas, colisoes e fechamento de terreno. Preserva os outros mapas, Data incremental, controles e protecoes de estabilidade.",
-  "publishedAt": "2026-12-11T06:13:14.789Z",
+  "notes": "Atualiza o convite do Discord na tela inicial e no botao da atividade para https://discord.gg/8ajqF5DDjX. Mapas, dados e controles preservados.",
+  "publishedAt": "2026-12-11T07:36:45.888Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build297",
-  "githubAssetName": "NOVA-ROLEPLAY-297.apk"
+  "githubTag": "v4.4-build298",
+  "githubAssetName": "NOVA-ROLEPLAY-298.apk"
 }
