@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 299,
+  "versionCode": 300,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build299/NOVA-ROLEPLAY-299.apk",
-  "sizeBytes": 138722998,
-  "sha256": "6239943c8a341868841e397044ae8680c417cac4b18a8f876b28ff6437dceabc",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build300/NOVA-ROLEPLAY-300.apk",
+  "sizeBytes": 142847279,
+  "sha256": "fa48ced83c323ed296c3d58bb1019f548599cd5fce99535f392e2b9d3f733164",
   "mandatory": true,
-  "notes": "Corrige a ordem de registro dos modelos personalizados, confirmacao de colisao, tetos e simbolos oficiais da base do Exercito.",
-  "publishedAt": "2026-12-11T12:18:34.536Z",
+  "notes": "Base Aerea Militar LKboss com interior, colisoes e placas do mapeamento atual.",
+  "publishedAt": "2026-12-11T23:51:21.726Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build299",
-  "githubAssetName": "NOVA-ROLEPLAY-299.apk"
+  "githubTag": "v4.4-build300",
+  "githubAssetName": "NOVA-ROLEPLAY-300.apk"
 }
