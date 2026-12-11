@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 92,
+  "build": 93,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build92/NOVA-Roleplay-PC-Setup-1.0.0-build92.exe",
-  "sha256": "e306ba80d38a9b1aec449aa053a10b79b9ef05de78ca433feb1ae7d70e6ae47e",
-  "sizeBytes": 191953464,
-  "notes": "Corrige captura de teclado pela HUD, libera controles em falhas da interface, encerra tarefas do telefone com seguranca e desativa copias conflitantes do MoonLoader. Preserva Data personalizada e mapas.",
-  "publishedAt": "2026-12-11T08:10:11.800Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build93/NOVA-Roleplay-PC-Setup-1.0.0-build93.exe",
+  "sha256": "c015ad697dff18ce0e2f12c627dbffd1ad5db2e5d6eb35473585fa3353d1d9a9",
+  "sizeBytes": 191953469,
+  "notes": "Restaura a integracao do MoonLoader da v90.",
+  "publishedAt": "2026-12-11T14:54:42.771Z"
 }
