@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 296,
+  "versionCode": 297,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build296/NOVA-ROLEPLAY-296.apk",
-  "sizeBytes": 135941814,
-  "sha256": "d64a4359b0623f0ee3b70e1b10feeb25e2e675277583d8f596978754273e99e0",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build297/NOVA-ROLEPLAY-297.apk",
+  "sizeBytes": 138383030,
+  "sha256": "6cb1a1d0a028ffee6b241e45a9187259cbb2cabbce83b82327a523fa110ae157",
   "mandatory": true,
-  "notes": "Novos veiculos com nomes e perfis atualizados, imagens do documento/IPVA e skins civis. Mantem a correcao de crash por colisao publicada na295, protecao de LODs e controles. Atualizacao incremental da Data.",
-  "publishedAt": "2026-12-10T20:36:27.817Z",
+  "notes": "Base do Exercito: modelos otimizados, texturas camufladas, colisoes e fechamento de terreno. Preserva os outros mapas, Data incremental, controles e protecoes de estabilidade.",
+  "publishedAt": "2026-12-11T06:13:14.789Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build296",
-  "githubAssetName": "NOVA-ROLEPLAY-296.apk"
+  "githubTag": "v4.4-build297",
+  "githubAssetName": "NOVA-ROLEPLAY-297.apk"
 }
