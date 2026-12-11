@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 91,
+  "build": 92,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build91/NOVA-Roleplay-PC-Setup-1.0.0-build91.exe",
-  "sha256": "de7e565983465c7f8ceb6c4502e5d8f9a514412956176d60da5c41697f0a42ee",
-  "sizeBytes": 191952979,
-  "notes": "Novos perfis de veiculos e imagens do documento/IPVA. Preserva correcao da Data realista, idioma, Mod Loader0.3.10 e perfis de memoria1,2 e4GB da versao90.",
-  "publishedAt": "2026-12-10T20:33:46.272Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build92/NOVA-Roleplay-PC-Setup-1.0.0-build92.exe",
+  "sha256": "e306ba80d38a9b1aec449aa053a10b79b9ef05de78ca433feb1ae7d70e6ae47e",
+  "sizeBytes": 191953464,
+  "notes": "Corrige captura de teclado pela HUD, libera controles em falhas da interface, encerra tarefas do telefone com seguranca e desativa copias conflitantes do MoonLoader. Preserva Data personalizada e mapas.",
+  "publishedAt": "2026-12-11T08:10:11.800Z"
 }
