@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 94,
+  "build": 95,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build94/NOVA-Roleplay-PC-Setup-1.0.0-build94.exe",
-  "sha256": "f4273f308f1dff13874a46fd7d2e3ad6f42418d4b4819e2df1b12a729a4dbbec",
-  "sizeBytes": 192292272,
-  "notes": "Corrige a importacao de Data personalizada e recupera textos ausentes ou invalidos com copia de seguranca.",
-  "publishedAt": "2026-12-12T12:49:08.478Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build95/NOVA-Roleplay-PC-Setup-1.0.0-build95.exe",
+  "sha256": "ba18171af57a226094667c1311445df2d9619cfc48af86b0d7208d5504b8705e",
+  "sizeBytes": 192293456,
+  "notes": "Integra o pacote obrigatorio de animacoes tambem nas Datas personalizadas, preservando os demais mods.",
+  "publishedAt": "2026-12-12T18:53:46.933Z"
 }
