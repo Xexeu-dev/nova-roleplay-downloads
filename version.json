@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 301,
+  "versionCode": 302,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build301/NOVA-ROLEPLAY-301.apk",
-  "sizeBytes": 143830319,
-  "sha256": "beda76cf9d54d48e6998cb98f9216afc5515c288957c200c5f958bc7811131e2",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build302/NOVA-ROLEPLAY-302.apk",
+  "sizeBytes": 144416521,
+  "sha256": "6e0dbe566a0bbcba422c400669b27158605f8e100b2ea306dc4f09ae51bbd80a",
   "mandatory": true,
-  "notes": "Alcatraz com interior, fabrica, escada de resgate e colisoes atualizadas.",
-  "publishedAt": "2026-12-12T10:58:07.670Z",
+  "notes": "HUD moderno/classico nas configuracoes. Vida e colete junto das necessidades no moderno; barras classicas e troca rapida mao/ultima arma. Mochila com quantidades. Alcatraz: paredes internas e colisoes corrigidas. Contato de pisos personalizados corrigido.",
+  "publishedAt": "2026-12-12T13:58:44.277Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build301",
-  "githubAssetName": "NOVA-ROLEPLAY-301.apk"
+  "githubTag": "v4.4-build302",
+  "githubAssetName": "NOVA-ROLEPLAY-302.apk"
 }
