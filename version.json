@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 300,
+  "versionCode": 301,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build300/NOVA-ROLEPLAY-300.apk",
-  "sizeBytes": 142847279,
-  "sha256": "fa48ced83c323ed296c3d58bb1019f548599cd5fce99535f392e2b9d3f733164",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build301/NOVA-ROLEPLAY-301.apk",
+  "sizeBytes": 143830319,
+  "sha256": "beda76cf9d54d48e6998cb98f9216afc5515c288957c200c5f958bc7811131e2",
   "mandatory": true,
-  "notes": "Base Aerea Militar LKboss com interior, colisoes e placas do mapeamento atual.",
-  "publishedAt": "2026-12-11T23:51:21.726Z",
+  "notes": "Alcatraz com interior, fabrica, escada de resgate e colisoes atualizadas.",
+  "publishedAt": "2026-12-12T10:58:07.670Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build300",
-  "githubAssetName": "NOVA-ROLEPLAY-300.apk"
+  "githubTag": "v4.4-build301",
+  "githubAssetName": "NOVA-ROLEPLAY-301.apk"
 }
