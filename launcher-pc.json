@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 93,
+  "build": 94,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build93/NOVA-Roleplay-PC-Setup-1.0.0-build93.exe",
-  "sha256": "c015ad697dff18ce0e2f12c627dbffd1ad5db2e5d6eb35473585fa3353d1d9a9",
-  "sizeBytes": 191953469,
-  "notes": "Restaura a integracao do MoonLoader da v90.",
-  "publishedAt": "2026-12-11T14:54:42.771Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build94/NOVA-Roleplay-PC-Setup-1.0.0-build94.exe",
+  "sha256": "f4273f308f1dff13874a46fd7d2e3ad6f42418d4b4819e2df1b12a729a4dbbec",
+  "sizeBytes": 192292272,
+  "notes": "Corrige a importacao de Data personalizada e recupera textos ausentes ou invalidos com copia de seguranca.",
+  "publishedAt": "2026-12-12T12:49:08.478Z"
 }
