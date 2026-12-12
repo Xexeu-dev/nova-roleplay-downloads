@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 302,
+  "versionCode": 303,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build302/NOVA-ROLEPLAY-302.apk",
-  "sizeBytes": 144416521,
-  "sha256": "6e0dbe566a0bbcba422c400669b27158605f8e100b2ea306dc4f09ae51bbd80a",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build303/NOVA-ROLEPLAY-303.apk",
+  "sizeBytes": 144514825,
+  "sha256": "30cecf5217f2bbf17c85fab387ff25ca35e2b335d48f06cc875258053cdda541",
   "mandatory": true,
-  "notes": "HUD moderno/classico nas configuracoes. Vida e colete junto das necessidades no moderno; barras classicas e troca rapida mao/ultima arma. Mochila com quantidades. Alcatraz: paredes internas e colisoes corrigidas. Contato de pisos personalizados corrigido.",
-  "publishedAt": "2026-12-12T13:58:44.277Z",
+  "notes": "Correcao do crash nativo identificado no relatorio de Paizao_Fx: renderizacao segura de texturas ainda sem raster, em ARM32 e ARM64. Alcatraz: colisao dos pisos e escadas reconstruida a partir do modelo visivel. HUD, dados do jogador e demais modelos preservados.",
+  "publishedAt": "2026-12-12T17:05:32.525Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build302",
-  "githubAssetName": "NOVA-ROLEPLAY-302.apk"
+  "githubTag": "v4.4-build303",
+  "githubAssetName": "NOVA-ROLEPLAY-303.apk"
 }
