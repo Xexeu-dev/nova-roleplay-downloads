@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 304,
+  "versionCode": 305,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build304/NOVA-ROLEPLAY-304.apk",
-  "sizeBytes": 142888713,
-  "sha256": "9ff1820095c7a8675cfc4bd2d23faa39efb71e5ac7ed7561256b788e27ea6116",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build305/NOVA-ROLEPLAY-305.apk",
+  "sizeBytes": 145158320,
+  "sha256": "cc372347d4361f2b4418b387ec61fbef8d2b0606722a01a1b514efe89cc4b1be",
   "mandatory": true,
-  "notes": "Alcatraz: colisao da fabrica reconstruida pela malha visivel, sem72 faces antigas fora do modelo. Emendas das seis partes alinhadas. Correcoes de crash, HUD e dados pessoais preservados.",
-  "publishedAt": "2026-12-12T18:33:53.874Z",
+  "notes": "HUD: mochila moderna funcional, mapa quadrado e painel de veiculos compacto. Controles de veiculo somente no contexto correto; chat Mobilador corrigido. Animacoes GTA V obrigatorias. Colisao Alcatraz e protecoes de crash preservadas.",
+  "publishedAt": "2026-12-12T18:54:16.992Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build304",
-  "githubAssetName": "NOVA-ROLEPLAY-304.apk"
+  "githubTag": "v4.4-build305",
+  "githubAssetName": "NOVA-ROLEPLAY-305.apk"
 }
