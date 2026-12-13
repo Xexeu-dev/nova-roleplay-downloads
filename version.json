@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 313,
+  "versionCode": 314,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build313/NOVA-ROLEPLAY-313.apk",
-  "sizeBytes": 162644229,
-  "sha256": "fe6cc3614d4606eeb87218e556c7c56809630586ff6995c737b5f6c181d64ea8",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build314/NOVA-ROLEPLAY-314.apk",
+  "sizeBytes": 162648472,
+  "sha256": "ab22f1375931bf692133b71b91e22c7f59196da1e7cdf5a047aa90fbab14a8e3",
   "mandatory": true,
-  "notes": "Frota da Policia Federal, perfis de conducao e protecao do Novator.",
-  "publishedAt": "2026-12-13T14:02:29.904Z",
+  "notes": "Oficina de placas de Alcatraz. Minijogos de corte e pintura.",
+  "publishedAt": "2026-12-13T15:42:16.729Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build313",
-  "githubAssetName": "NOVA-ROLEPLAY-313.apk"
+  "githubTag": "v4.6-build314",
+  "githubAssetName": "NOVA-ROLEPLAY-314.apk"
 }
