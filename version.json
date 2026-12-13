@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 305,
+  "versionCode": 306,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build305/NOVA-ROLEPLAY-305.apk",
-  "sizeBytes": 145158320,
-  "sha256": "cc372347d4361f2b4418b387ec61fbef8d2b0606722a01a1b514efe89cc4b1be",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build306/NOVA-ROLEPLAY-306.apk",
+  "sizeBytes": 145330352,
+  "sha256": "b16dc32225747aa4d6bb2bc847a423080a79ae16cba40a6a1a519a8bea404408",
   "mandatory": true,
-  "notes": "HUD: mochila moderna funcional, mapa quadrado e painel de veiculos compacto. Controles de veiculo somente no contexto correto; chat Mobilador corrigido. Animacoes GTA V obrigatorias. Colisao Alcatraz e protecoes de crash preservadas.",
-  "publishedAt": "2026-12-12T18:54:16.992Z",
+  "notes": "Pisos de Alcatraz alinhados, mapas com prioridade, botao de acao nativo e verificacao da Data com animacoes instaladas.",
+  "publishedAt": "2026-12-13T00:00:36.718Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build305",
-  "githubAssetName": "NOVA-ROLEPLAY-305.apk"
+  "githubTag": "v4.4-build306",
+  "githubAssetName": "NOVA-ROLEPLAY-306.apk"
 }
