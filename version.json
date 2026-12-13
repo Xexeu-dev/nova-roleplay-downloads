@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 311,
+  "versionCode": 312,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build311/NOVA-ROLEPLAY-311.apk",
-  "sizeBytes": 162640133,
-  "sha256": "d544b0894e61bd2e439d58c361a269303508e314843980bc24e3da5750ecc528",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build312/NOVA-ROLEPLAY-312.apk",
+  "sizeBytes": 162644229,
+  "sha256": "be1cbfff906dd140b9d6aeedd1f311f83175417e57c6f67e8bb51eb813d7ebbf",
   "mandatory": true,
-  "notes": "Nova sede da Policia Federal em San Fierro, interiores e garagem.",
-  "publishedAt": "2026-12-13T10:24:25.380Z",
+  "notes": "Policia Federal na estacao de San Fierro, terreno e garagem.",
+  "publishedAt": "2026-12-13T11:57:27.450Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build311",
-  "githubAssetName": "NOVA-ROLEPLAY-311.apk"
+  "githubTag": "v4.6-build312",
+  "githubAssetName": "NOVA-ROLEPLAY-312.apk"
 }
