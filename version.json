@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 307,
+  "versionCode": 308,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build307/NOVA-ROLEPLAY-307.apk",
-  "sizeBytes": 147488944,
-  "sha256": "bcc4a46a6c2cd31c9636bc061cfe96cbf52a23a381242dd160d99ddb660e0554",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build308/NOVA-ROLEPLAY-308.apk",
+  "sizeBytes": 156836016,
+  "sha256": "e272ac16e99580306e311265d8a9a6a027068965b1b219f01db5cf1a70fce1d6",
   "mandatory": true,
-  "notes": "Novas previas dos veiculos na concessionaria e na garagem, incluindo a Mercedes-Benz G63 AMG 6x6.",
-  "publishedAt": "2026-12-13T00:54:20.080Z",
+  "notes": "Mansao M7 com duas entradas, terreno, interiores e colisoes.",
+  "publishedAt": "2026-12-13T01:44:23.170Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build307",
-  "githubAssetName": "NOVA-ROLEPLAY-307.apk"
+  "githubTag": "v4.4-build308",
+  "githubAssetName": "NOVA-ROLEPLAY-308.apk"
 }
