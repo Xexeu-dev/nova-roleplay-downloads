@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 97,
+  "build": 98,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build97/NOVA-Roleplay-PC-Setup-1.0.0-build97.exe",
-  "sha256": "46fe546a54fb4672ee83cd7934ca5fe92a3bbcd32612219963592b6193987ad5",
-  "sizeBytes": 194415728,
-  "notes": "Recuperacao de tela congelada: Ctrl + Shift + F11 no GTA para minimizar e escolher se deseja fechar.",
-  "publishedAt": "2026-12-13T15:32:11.007Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build98/NOVA-Roleplay-PC-Setup-1.0.0-build98.exe",
+  "sha256": "3282ff9efb4a1077507fd6a5bd8741d880d0260867fb45eed8409a38a671c04f",
+  "sizeBytes": 194419116,
+  "notes": "Alcatraz: corte de aluminio e pintura de placas. Recuperacao de tela com Ctrl + Shift + F11.",
+  "publishedAt": "2026-12-13T15:40:46.322Z"
 }
