@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 96,
+  "build": 97,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build96/NOVA-Roleplay-PC-Setup-1.0.0-build96.exe",
-  "sha256": "d9fb166e47dd5572d1ce07144f15099007d1428f3129746fa2c642d85dba470b",
-  "sizeBytes": 194414834,
-  "notes": "Novas fotos na garagem e na concessionaria, com G63 AMG 6x6 e integracao dos modelos oficiais na Data personalizada.",
-  "publishedAt": "2026-12-13T00:54:35.323Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build97/NOVA-Roleplay-PC-Setup-1.0.0-build97.exe",
+  "sha256": "46fe546a54fb4672ee83cd7934ca5fe92a3bbcd32612219963592b6193987ad5",
+  "sizeBytes": 194415728,
+  "notes": "Recuperacao de tela congelada: Ctrl + Shift + F11 no GTA para minimizar e escolher se deseja fechar.",
+  "publishedAt": "2026-12-13T15:32:11.007Z"
 }
