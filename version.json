@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 309,
-  "versionName": "4.5",
+  "versionCode": 310,
+  "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.5-build309/NOVA-ROLEPLAY-309.apk",
-  "sizeBytes": 155426992,
-  "sha256": "88a0dca26929bb7cad3ffec361870e6df270382d95dd6ebe3c8dd4e06bbc4304",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build310/NOVA-ROLEPLAY-310.apk",
+  "sizeBytes": 158564613,
+  "sha256": "f8ac22605f1a90da6ee0742a7e595fa263dce2b49fd517c7b34590689306bd36",
   "mandatory": true,
-  "notes": "Retorno das animacoes originais do jogo no lugar do pacote GTA V.",
-  "publishedAt": "2026-12-13T02:37:43.287Z",
+  "notes": "Atualizacao de sessao, sincronizacao, dancas, rodas, lombadas e Alcatraz.",
+  "publishedAt": "2026-12-13T08:22:43.659Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.5-build309",
-  "githubAssetName": "NOVA-ROLEPLAY-309.apk"
+  "githubTag": "v4.6-build310",
+  "githubAssetName": "NOVA-ROLEPLAY-310.apk"
 }
