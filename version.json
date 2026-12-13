@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 308,
-  "versionName": "4.4",
+  "versionCode": 309,
+  "versionName": "4.5",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build308/NOVA-ROLEPLAY-308.apk",
-  "sizeBytes": 156836016,
-  "sha256": "e272ac16e99580306e311265d8a9a6a027068965b1b219f01db5cf1a70fce1d6",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.5-build309/NOVA-ROLEPLAY-309.apk",
+  "sizeBytes": 155426992,
+  "sha256": "88a0dca26929bb7cad3ffec361870e6df270382d95dd6ebe3c8dd4e06bbc4304",
   "mandatory": true,
-  "notes": "Mansao M7 com duas entradas, terreno, interiores e colisoes.",
-  "publishedAt": "2026-12-13T01:44:23.170Z",
+  "notes": "Retorno das animacoes originais do jogo no lugar do pacote GTA V.",
+  "publishedAt": "2026-12-13T02:37:43.287Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build308",
-  "githubAssetName": "NOVA-ROLEPLAY-308.apk"
+  "githubTag": "v4.5-build309",
+  "githubAssetName": "NOVA-ROLEPLAY-309.apk"
 }
