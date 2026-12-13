@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 306,
+  "versionCode": 307,
   "versionName": "4.4",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build306/NOVA-ROLEPLAY-306.apk",
-  "sizeBytes": 145330352,
-  "sha256": "b16dc32225747aa4d6bb2bc847a423080a79ae16cba40a6a1a519a8bea404408",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.4-build307/NOVA-ROLEPLAY-307.apk",
+  "sizeBytes": 147488944,
+  "sha256": "bcc4a46a6c2cd31c9636bc061cfe96cbf52a23a381242dd160d99ddb660e0554",
   "mandatory": true,
-  "notes": "Pisos de Alcatraz alinhados, mapas com prioridade, botao de acao nativo e verificacao da Data com animacoes instaladas.",
-  "publishedAt": "2026-12-13T00:00:36.718Z",
+  "notes": "Novas previas dos veiculos na concessionaria e na garagem, incluindo a Mercedes-Benz G63 AMG 6x6.",
+  "publishedAt": "2026-12-13T00:54:20.080Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.4-build306",
-  "githubAssetName": "NOVA-ROLEPLAY-306.apk"
+  "githubTag": "v4.4-build307",
+  "githubAssetName": "NOVA-ROLEPLAY-307.apk"
 }
