@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 312,
+  "versionCode": 313,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build312/NOVA-ROLEPLAY-312.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build313/NOVA-ROLEPLAY-313.apk",
   "sizeBytes": 162644229,
-  "sha256": "be1cbfff906dd140b9d6aeedd1f311f83175417e57c6f67e8bb51eb813d7ebbf",
+  "sha256": "fe6cc3614d4606eeb87218e556c7c56809630586ff6995c737b5f6c181d64ea8",
   "mandatory": true,
-  "notes": "Policia Federal na estacao de San Fierro, terreno e garagem.",
-  "publishedAt": "2026-12-13T11:57:27.450Z",
+  "notes": "Frota da Policia Federal, perfis de conducao e protecao do Novator.",
+  "publishedAt": "2026-12-13T14:02:29.904Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build312",
-  "githubAssetName": "NOVA-ROLEPLAY-312.apk"
+  "githubTag": "v4.6-build313",
+  "githubAssetName": "NOVA-ROLEPLAY-313.apk"
 }
