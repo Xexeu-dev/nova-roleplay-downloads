@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 98,
+  "build": 99,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build98/NOVA-Roleplay-PC-Setup-1.0.0-build98.exe",
-  "sha256": "3282ff9efb4a1077507fd6a5bd8741d880d0260867fb45eed8409a38a671c04f",
-  "sizeBytes": 194419116,
-  "notes": "Alcatraz: corte de aluminio e pintura de placas. Recuperacao de tela com Ctrl + Shift + F11.",
-  "publishedAt": "2026-12-13T15:40:46.322Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build99/NOVA-Roleplay-PC-Setup-1.0.0-build99.exe",
+  "sha256": "ad0cef1b89759d0b3479bf73119d79d5e38c71c90be26e7d414cb6032251a66d",
+  "sizeBytes": 194419200,
+  "notes": "Alcatraz: confirmacao de abertura do recorte e pintura e liberacao automatica dos controles se o menu nao abrir.",
+  "publishedAt": "2026-12-13T16:03:44.110Z"
 }
