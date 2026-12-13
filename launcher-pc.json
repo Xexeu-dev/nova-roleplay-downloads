@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 95,
+  "build": 96,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build95/NOVA-Roleplay-PC-Setup-1.0.0-build95.exe",
-  "sha256": "ba18171af57a226094667c1311445df2d9619cfc48af86b0d7208d5504b8705e",
-  "sizeBytes": 192293456,
-  "notes": "Integra o pacote obrigatorio de animacoes tambem nas Datas personalizadas, preservando os demais mods.",
-  "publishedAt": "2026-12-12T18:53:46.933Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build96/NOVA-Roleplay-PC-Setup-1.0.0-build96.exe",
+  "sha256": "d9fb166e47dd5572d1ce07144f15099007d1428f3129746fa2c642d85dba470b",
+  "sizeBytes": 194414834,
+  "notes": "Novas fotos na garagem e na concessionaria, com G63 AMG 6x6 e integracao dos modelos oficiais na Data personalizada.",
+  "publishedAt": "2026-12-13T00:54:35.323Z"
 }
