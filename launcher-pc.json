@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 100,
+  "build": 101,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build100/NOVA-Roleplay-PC-Setup-1.0.0-build100.exe",
-  "sha256": "083caa12aa978e925d2016e523c228340cae65f08c6c545b7de2dd7deb886a1d",
-  "sizeBytes": 194418570,
-  "notes": "Paineis isolados ao abrir menus. Confirmacao de corte e pintura de placas com recuperacao de falhas.",
-  "publishedAt": "2026-12-13T21:25:40.835Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build101/NOVA-Roleplay-PC-Setup-1.0.0-build101.exe",
+  "sha256": "4651d469bc8e7c421f346670169b56331889e651132d50744c1403acd76a1a2f",
+  "sizeBytes": 194419438,
+  "notes": "Carregamento do mapa: reconhecimento da Data personalizada e controle adaptativo do cache de streaming.",
+  "publishedAt": "2026-12-14T06:55:02.586Z"
 }
