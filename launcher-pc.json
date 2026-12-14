@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 104,
+  "build": 105,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build104/NOVA-Roleplay-PC-Setup-1.0.0-build104.exe",
-  "sha256": "659d5ea7847ef99c5cb239dc3e13b2f661203a56b1ddc4b5dad8afb7c2b804d0",
-  "sizeBytes": 194431499,
-  "notes": "Telao sincronizado na praia de Santa Maria e painel de controle da NOVA.",
-  "publishedAt": "2026-12-14T15:45:08.263Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build105/NOVA-Roleplay-PC-Setup-1.0.0-build105.exe",
+  "sha256": "8b28b2d761d299a901e2e96227b3ad60e8e4298268943454d90f5ff32f46da6a",
+  "sizeBytes": 194435457,
+  "notes": "Telao da praia em 3D, colar links e controles da fila.",
+  "publishedAt": "2026-12-14T22:21:37.323Z"
 }
