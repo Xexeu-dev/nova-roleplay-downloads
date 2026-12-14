@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 101,
+  "build": 102,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build101/NOVA-Roleplay-PC-Setup-1.0.0-build101.exe",
-  "sha256": "4651d469bc8e7c421f346670169b56331889e651132d50744c1403acd76a1a2f",
-  "sizeBytes": 194419438,
-  "notes": "Carregamento do mapa: reconhecimento da Data personalizada e controle adaptativo do cache de streaming.",
-  "publishedAt": "2026-12-14T06:55:02.586Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build102/NOVA-Roleplay-PC-Setup-1.0.0-build102.exe",
+  "sha256": "d48cf37cf91c5d32d0436d053aa2ff66528df853b732093003e08b97bdcd723f",
+  "sizeBytes": 194420372,
+  "notes": "Corrige o fechamento do GTA ao carregar efeitos em Datas personalizadas. O plugin FxsFuncs afetado fica em backup.",
+  "publishedAt": "2026-12-14T08:05:08.977Z"
 }
