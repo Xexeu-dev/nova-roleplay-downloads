@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 314,
+  "versionCode": 315,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build314/NOVA-ROLEPLAY-314.apk",
-  "sizeBytes": 162648472,
-  "sha256": "ab22f1375931bf692133b71b91e22c7f59196da1e7cdf5a047aa90fbab14a8e3",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build315/NOVA-ROLEPLAY-315.apk",
+  "sizeBytes": 162653107,
+  "sha256": "207f4fb1b9228b76e4da076dd6947d2f9022b0d77be1e601238fe5b280664c92",
   "mandatory": true,
-  "notes": "Oficina de placas de Alcatraz. Minijogos de corte e pintura.",
-  "publishedAt": "2026-12-13T15:42:16.729Z",
+  "notes": "Telao sincronizado da praia de Santa Maria.",
+  "publishedAt": "2026-12-14T15:45:09.179Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build314",
-  "githubAssetName": "NOVA-ROLEPLAY-314.apk"
+  "githubTag": "v4.6-build315",
+  "githubAssetName": "NOVA-ROLEPLAY-315.apk"
 }
