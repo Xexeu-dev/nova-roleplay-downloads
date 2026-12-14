@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 102,
+  "build": 103,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build102/NOVA-Roleplay-PC-Setup-1.0.0-build102.exe",
-  "sha256": "d48cf37cf91c5d32d0436d053aa2ff66528df853b732093003e08b97bdcd723f",
-  "sizeBytes": 194420372,
-  "notes": "Corrige o fechamento do GTA ao carregar efeitos em Datas personalizadas. O plugin FxsFuncs afetado fica em backup.",
-  "publishedAt": "2026-12-14T08:05:08.977Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build103/NOVA-Roleplay-PC-Setup-1.0.0-build103.exe",
+  "sha256": "181bd905bba5267046796e4c46a1ed6eab96d70e5049dba04575359a9b4d1094",
+  "sizeBytes": 194420069,
+  "notes": "Corrige o fechamento do GTA ao carregar efeitos em Datas personalizadas. Restaura os efeitos oficiais e guarda o pacote NextGen incompatível em backup.",
+  "publishedAt": "2026-12-14T08:14:02.760Z"
 }
