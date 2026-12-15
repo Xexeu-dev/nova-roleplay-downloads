@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 107,
+  "build": 108,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build107/NOVA-Roleplay-PC-Setup-1.0.0-build107.exe",
-  "sha256": "4577b336b548e549dae21873ba4c136378c8e5d216eba60d28ad773db4913175",
-  "sizeBytes": 194440615,
-  "notes": "Mapas: verificacao obrigatoria do modulo de 2000 remocoes em cada entrada, inclusive na Data personalizada.",
-  "publishedAt": "2026-12-15T20:01:20.665Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build108/NOVA-Roleplay-PC-Setup-1.0.0-build108.exe",
+  "sha256": "1c1170bc8ddabb7fc95e1f4e37dd98e07132adadf18983c4312e1c55a88bcabd",
+  "sizeBytes": 194441674,
+  "notes": "Estabilidade no PC: ajuste progressivo do cache de modelos e monitoramento mais leve durante a partida.",
+  "publishedAt": "2026-12-15T22:12:55.581Z"
 }
