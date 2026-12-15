@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 106,
+  "build": 107,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build106/NOVA-Roleplay-PC-Setup-1.0.0-build106.exe",
-  "sha256": "bfbbd51c2ab890b67c63c4e3959d3134a48551ae44cb5be30452c6bb89c637da",
-  "sizeBytes": 194437396,
-  "notes": "Telao da praia, links pelo chat, lives e quatro placas por lote.",
-  "publishedAt": "2026-12-15T06:20:03.154Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build107/NOVA-Roleplay-PC-Setup-1.0.0-build107.exe",
+  "sha256": "4577b336b548e549dae21873ba4c136378c8e5d216eba60d28ad773db4913175",
+  "sizeBytes": 194440615,
+  "notes": "Mapas: verificacao obrigatoria do modulo de 2000 remocoes em cada entrada, inclusive na Data personalizada.",
+  "publishedAt": "2026-12-15T20:01:20.665Z"
 }
