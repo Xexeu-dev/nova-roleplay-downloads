@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 316,
+  "versionCode": 317,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build316/NOVA-ROLEPLAY-316.apk",
-  "sizeBytes": 162657203,
-  "sha256": "492b4b67efeaed4b6f7702e31f35028f7085ede59f47250a4dfa2084db309880",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build317/NOVA-ROLEPLAY-317.apk",
+  "sizeBytes": 162661299,
+  "sha256": "b0a7d0ade94a3cdce6720456798c97912e479bb3ccf462477ac1d6fd3043f652",
   "mandatory": true,
-  "notes": "Telao 3D na praia, botao Colar e fila sincronizada.",
-  "publishedAt": "2026-12-14T22:21:40.303Z",
+  "notes": "Mapas fixos na regiao, reparo incremental da Data, telao ao vivo e lote de quatro placas.",
+  "publishedAt": "2026-12-15T06:19:14.302Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build316",
-  "githubAssetName": "NOVA-ROLEPLAY-316.apk"
+  "githubTag": "v4.6-build317",
+  "githubAssetName": "NOVA-ROLEPLAY-317.apk"
 }
