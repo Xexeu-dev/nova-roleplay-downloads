@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 317,
+  "versionCode": 318,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build317/NOVA-ROLEPLAY-317.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build318/NOVA-ROLEPLAY-318.apk",
   "sizeBytes": 162661299,
-  "sha256": "b0a7d0ade94a3cdce6720456798c97912e479bb3ccf462477ac1d6fd3043f652",
+  "sha256": "905995b7d0acfd1c00cd6fe2ec3b9aed2da3bbe8826cf47f3b1eb04e6d9ce1a5",
   "mandatory": true,
-  "notes": "Mapas fixos na regiao, reparo incremental da Data, telao ao vivo e lote de quatro placas.",
-  "publishedAt": "2026-12-15T06:19:14.302Z",
+  "notes": "Mapas: registro dinamico de 2000 ou mais remocoes, com protecao das estruturas e limpeza na reconexao.",
+  "publishedAt": "2026-12-15T20:07:23.552Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build317",
-  "githubAssetName": "NOVA-ROLEPLAY-317.apk"
+  "githubTag": "v4.6-build318",
+  "githubAssetName": "NOVA-ROLEPLAY-318.apk"
 }
