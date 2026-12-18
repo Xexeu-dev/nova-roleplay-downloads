@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 109,
+  "build": 110,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build109/NOVA-Roleplay-PC-Setup-1.0.0-build109.exe",
-  "sha256": "845ed437be7157ef71e718341515423bc62bcbe9598299b3e8bdb3d904016fb9",
-  "sizeBytes": 194289768,
-  "notes": "Mapas, mods obrigatorios, catalogo de veiculos e rodas.",
-  "publishedAt": "2026-12-18T01:03:08.782Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build110/NOVA-Roleplay-PC-Setup-1.0.0-build110.exe",
+  "sha256": "4b070c5538c7a0c38511394b7d32a5c3f6b0b765c6ba449bbf8dc0fa154637a0",
+  "sizeBytes": 194291547,
+  "notes": "Aviso de uso exclusivo da Data modificada na NOVA RP.",
+  "publishedAt": "2026-12-18T01:16:28.842Z"
 }
