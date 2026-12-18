@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 321,
+  "versionCode": 322,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build321/NOVA-ROLEPLAY-321.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build322/NOVA-ROLEPLAY-322.apk",
   "sizeBytes": 162513843,
-  "sha256": "7edb8448544f9073e4d663c9b6239b235db1ee0f379862446fabcf5bd3077548",
+  "sha256": "84e681cd1dd869e558cffcffc8ff5cd02e103736cc224541ca5e542f0a56ef63",
   "mandatory": true,
-  "notes": "Mobilador: menu de veiculos pela tecla N e postura ao acelerar e frear motos.",
-  "publishedAt": "2026-12-18T10:31:44.058Z",
+  "notes": "Fotos ampliadas no telefone, compartilhamento, denuncias e atividade de voz.",
+  "publishedAt": "2026-12-18T22:27:51.597Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build321",
-  "githubAssetName": "NOVA-ROLEPLAY-321.apk"
+  "githubTag": "v4.6-build322",
+  "githubAssetName": "NOVA-ROLEPLAY-322.apk"
 }
