@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 108,
+  "build": 109,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build108/NOVA-Roleplay-PC-Setup-1.0.0-build108.exe",
-  "sha256": "1c1170bc8ddabb7fc95e1f4e37dd98e07132adadf18983c4312e1c55a88bcabd",
-  "sizeBytes": 194441674,
-  "notes": "Estabilidade no PC: ajuste progressivo do cache de modelos e monitoramento mais leve durante a partida.",
-  "publishedAt": "2026-12-15T22:12:55.581Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build109/NOVA-Roleplay-PC-Setup-1.0.0-build109.exe",
+  "sha256": "845ed437be7157ef71e718341515423bc62bcbe9598299b3e8bdb3d904016fb9",
+  "sizeBytes": 194289768,
+  "notes": "Mapas, mods obrigatorios, catalogo de veiculos e rodas.",
+  "publishedAt": "2026-12-18T01:03:08.782Z"
 }
