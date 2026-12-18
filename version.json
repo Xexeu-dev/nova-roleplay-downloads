@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 319,
+  "versionCode": 320,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build319/NOVA-ROLEPLAY-319.apk",
-  "sizeBytes": 162661299,
-  "sha256": "13cec885bda6ccf8e67bc3a4d612b4a2069678b943869acac3966208d644e88f",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build320/NOVA-ROLEPLAY-320.apk",
+  "sizeBytes": 162513843,
+  "sha256": "8d3a13cd0bddd938848a9c5db2277012478010668b6c0d92fcd66b60cda1213b",
   "mandatory": true,
-  "notes": "Mobilador: Enter no chat, F para entrar e sair de veiculos e botao esquerdo configuravel.",
-  "publishedAt": "2026-12-16T01:14:06.655Z",
+  "notes": "Chat do mobilador, entrada em veiculos, mapas, rodas e mods oficiais da NOVA.",
+  "publishedAt": "2026-12-18T01:06:41.853Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build319",
-  "githubAssetName": "NOVA-ROLEPLAY-319.apk"
+  "githubTag": "v4.6-build320",
+  "githubAssetName": "NOVA-ROLEPLAY-320.apk"
 }
