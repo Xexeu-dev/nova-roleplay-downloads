@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 322,
+  "versionCode": 323,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build322/NOVA-ROLEPLAY-322.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build323/NOVA-ROLEPLAY-323.apk",
   "sizeBytes": 162513843,
-  "sha256": "84e681cd1dd869e558cffcffc8ff5cd02e103736cc224541ca5e542f0a56ef63",
+  "sha256": "10e1fbc990150e0bb8d78fc3c6d36e9edf126ae436ab6aedf2e9b1f5706e7079",
   "mandatory": true,
-  "notes": "Fotos ampliadas no telefone, compartilhamento, denuncias e atividade de voz.",
-  "publishedAt": "2026-12-18T22:27:51.597Z",
+  "notes": "Corrigida a verificacao de mods e animacoes para reutilizar a Data instalada e baixar apenas o que precisar de reparo.",
+  "publishedAt": "2026-12-19T18:28:06.502Z",
   "minimumVersionCode": 292,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build322",
-  "githubAssetName": "NOVA-ROLEPLAY-322.apk"
+  "githubTag": "v4.6-build323",
+  "githubAssetName": "NOVA-ROLEPLAY-323.apk"
 }
