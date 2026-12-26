@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 112,
+  "build": 113,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build112/NOVA-Roleplay-PC-Setup-1.0.0-build112.exe",
-  "sha256": "9f3ea7ac14c5c9bbae097e71088ff9038dde148afdefb408dca81fd05103a9fa",
-  "sizeBytes": 194290457,
-  "notes": "Reparo de colisões, cenários e interiores ao trocar de Data. Os arquivos conflitantes ficam no backup da instalação.",
-  "publishedAt": "2026-12-19T10:39:03.198Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build113/NOVA-Roleplay-PC-Setup-1.0.0-build113.exe",
+  "sha256": "945ab4b6ce57b4578fa0b54db728171fe534ab864cdd859d67b39eb64637c70e",
+  "sizeBytes": 194305406,
+  "notes": "Corre??o de cen?rio e ch?o no PC. Texturas leves autom?ticas em PCs com at? 4 GB de RAM. Para solicitar uma recarga da regi?o, pare em terra e use /recarregarmapa.",
+  "publishedAt": "2026-12-26T15:02:18.734Z"
 }
