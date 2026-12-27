@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 116,
+  "build": 117,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build116/NOVA-Roleplay-PC-Setup-1.0.0-build116.exe",
-  "sha256": "40cf517988ffde82839636ddc740f44ab7501a0bd0dd22c5d990ccc714bed9b3",
-  "sizeBytes": 194570741,
-  "notes": "Nova Roleplay PC 116. Ajuste do enquadramento do criador HTML e do radar. Mantidos o mapa, a HUD e o teste local de FPS. Acesso restrito aos administradores durante esta etapa.",
-  "publishedAt": "2026-12-27T23:10:48.757Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build117/NOVA-Roleplay-PC-Setup-1.0.0-build117.exe",
+  "sha256": "dfa4bfa21a039dda1cfeb3ae3ffd146b75514e1833b0a14fbd6990219e283c35",
+  "sizeBytes": 196874722,
+  "notes": "Nova Roleplay PC 117. Telefone HTML, chat com fade, velocimetro compacto, ajustes de dirigibilidade e interior do Pillbox Hill. Teste fechado para administradores.",
+  "publishedAt": "2026-12-27T23:51:36.832Z"
 }
