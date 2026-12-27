@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 115,
+  "build": 116,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build115/NOVA-Roleplay-PC-Setup-1.0.0-build115.exe",
-  "sha256": "6453334e40c9aba66aa9ddd6c2ea9e2dc6c122de1add4606cf61c2e2af6fca84",
-  "sizeBytes": 194569525,
-  "notes": "Nova Roleplay PC 115. Atualize para jogar. Download por pacotes, teste local de FPS e registro de quedas abaixo de 57 FPS. O servidor continua restrito aos administradores durante os testes.",
-  "publishedAt": "2026-12-27T22:04:15.480Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build116/NOVA-Roleplay-PC-Setup-1.0.0-build116.exe",
+  "sha256": "40cf517988ffde82839636ddc740f44ab7501a0bd0dd22c5d990ccc714bed9b3",
+  "sizeBytes": 194570741,
+  "notes": "Nova Roleplay PC 116. Ajuste do enquadramento do criador HTML e do radar. Mantidos o mapa, a HUD e o teste local de FPS. Acesso restrito aos administradores durante esta etapa.",
+  "publishedAt": "2026-12-27T23:10:48.757Z"
 }
