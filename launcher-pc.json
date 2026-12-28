@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 119,
+  "build": 120,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build119/NOVA-Roleplay-PC-Setup-1.0.0-build119.exe",
-  "sha256": "2cdaac34a2dc7bc8cbf5180f88f323229712f7e16f230a24b090bc1d0b50035e",
-  "sizeBytes": 204030971,
-  "notes": "Nova Roleplay PC 119. Menu de pausa mais rapido, ajustes do mapa e preferencias locais de inicializacao.",
-  "publishedAt": "2026-12-28T03:28:37.922Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build120/NOVA-Roleplay-PC-Setup-1.0.0-build120.exe",
+  "sha256": "7053a26c2b5a0440e24fa68c44cc30024a2abea7060b1dc058b5800499d6df3c",
+  "sizeBytes": 203294574,
+  "notes": "Nova Roleplay PC 120. Praca verde, chat compacto, minimapa, ajustes de postura e nova interface de lockpick.",
+  "publishedAt": "2026-12-28T12:27:36.316Z"
 }
