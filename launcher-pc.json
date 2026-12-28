@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 120,
+  "build": 124,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build120/NOVA-Roleplay-PC-Setup-1.0.0-build120.exe",
-  "sha256": "7053a26c2b5a0440e24fa68c44cc30024a2abea7060b1dc058b5800499d6df3c",
-  "sizeBytes": 203294574,
-  "notes": "Nova Roleplay PC 120. Praca verde, chat compacto, minimapa, ajustes de postura e nova interface de lockpick.",
-  "publishedAt": "2026-12-28T12:27:36.316Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build124/NOVA-Roleplay-PC-Setup-1.0.0-build124.exe",
+  "sha256": "f7289befe9bcd9e1ce2dd802c7190da5234683acfc347b353e05a914629d635c",
+  "sizeBytes": 243929230,
+  "notes": "Nova Roleplay PC 124. Tela de carregamento da cidade ate o login HTML, ajustes dos veiculos, painel de animacoes transparente, garagem e concessionaria.",
+  "publishedAt": "2026-12-28T23:39:41.174Z"
 }
