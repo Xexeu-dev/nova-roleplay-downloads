@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 323,
+  "versionCode": 324,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build323/NOVA-ROLEPLAY-323.apk",
-  "sizeBytes": 162513843,
-  "sha256": "10e1fbc990150e0bb8d78fc3c6d36e9edf126ae436ab6aedf2e9b1f5706e7079",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build324/NOVA-ROLEPLAY.apk",
+  "sizeBytes": 341489433,
+  "sha256": "52db802a6a66ce0824c7ab34c4e2a538616e329da0dd419f1b25ff2e510ee103",
   "mandatory": true,
-  "notes": "Corrigida a verificacao de mods e animacoes para reutilizar a Data instalada e baixar apenas o que precisar de reparo.",
-  "publishedAt": "2026-12-19T18:28:06.502Z",
-  "minimumVersionCode": 292,
+  "notes": "Atualização geral da NOVA. Mapa com reparo automático, ícones da garagem, concessionária e oficina e correção de falha ao carregar objetos.",
+  "publishedAt": "2026-12-29T00:12:21.778Z",
+  "minimumVersionCode": 324,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build323",
-  "githubAssetName": "NOVA-ROLEPLAY-323.apk"
+  "githubTag": "v4.6-build324",
+  "githubAssetName": "NOVA-ROLEPLAY.apk"
 }
