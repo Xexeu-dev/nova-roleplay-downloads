@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 126,
+  "build": 127,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build126/NOVA-Roleplay-PC-Setup-1.0.0-build126.exe",
-  "sha256": "2c4209e112359ad8843248bbd12f3262f65f17139493d4d711c474c7bea6f0a7",
-  "sizeBytes": 282160257,
-  "notes": "Nova Roleplay PC 126. Ajuste do aviso opcional do fastman92 ao iniciar o jogo e o teste local. Inclui as 13 comunidades otimizadas.",
-  "publishedAt": "2026-12-29T01:37:57.956Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build127/NOVA-Roleplay-PC-Setup-1.0.0-build127.exe",
+  "sha256": "e660a3536fa34f24234dce49d9ee6cdeabe37434642b05fece2320682629a15e",
+  "sizeBytes": 519582497,
+  "notes": "NOVA Roleplay PC 127. Hospital St. Fiacre, lojas Binco, comunidades e melhorias no mapa e na recuperação de downloads.",
+  "publishedAt": "2026-12-29T19:42:03.285Z"
 }
