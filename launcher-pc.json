@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 125,
+  "build": 126,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build125/NOVA-Roleplay-PC-Setup-1.0.0-build125.exe",
-  "sha256": "5541a01cc81b7d4f072d65d193bd2296a4b21f5da760a22f0e6512feb7dc4ff5",
-  "sizeBytes": 282158925,
-  "notes": "Nova Roleplay PC 125. 13 comunidades com texturas otimizadas e colisoes. Tela de carregamento ate o login HTML, ajustes de garagem e veiculos.",
-  "publishedAt": "2026-12-29T01:19:01.534Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build126/NOVA-Roleplay-PC-Setup-1.0.0-build126.exe",
+  "sha256": "2c4209e112359ad8843248bbd12f3262f65f17139493d4d711c474c7bea6f0a7",
+  "sizeBytes": 282160257,
+  "notes": "Nova Roleplay PC 126. Ajuste do aviso opcional do fastman92 ao iniciar o jogo e o teste local. Inclui as 13 comunidades otimizadas.",
+  "publishedAt": "2026-12-29T01:37:57.956Z"
 }
