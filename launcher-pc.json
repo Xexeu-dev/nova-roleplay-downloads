@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 124,
+  "build": 125,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build124/NOVA-Roleplay-PC-Setup-1.0.0-build124.exe",
-  "sha256": "f7289befe9bcd9e1ce2dd802c7190da5234683acfc347b353e05a914629d635c",
-  "sizeBytes": 243929230,
-  "notes": "Nova Roleplay PC 124. Tela de carregamento da cidade ate o login HTML, ajustes dos veiculos, painel de animacoes transparente, garagem e concessionaria.",
-  "publishedAt": "2026-12-28T23:39:41.174Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build125/NOVA-Roleplay-PC-Setup-1.0.0-build125.exe",
+  "sha256": "5541a01cc81b7d4f072d65d193bd2296a4b21f5da760a22f0e6512feb7dc4ff5",
+  "sizeBytes": 282158925,
+  "notes": "Nova Roleplay PC 125. 13 comunidades com texturas otimizadas e colisoes. Tela de carregamento ate o login HTML, ajustes de garagem e veiculos.",
+  "publishedAt": "2026-12-29T01:19:01.534Z"
 }
