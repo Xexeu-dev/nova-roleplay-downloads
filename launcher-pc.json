@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 128,
+  "build": 129,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build128/NOVA-Roleplay-PC-Setup-1.0.0-build128.exe",
-  "sha256": "f86cd186a1f30085661da6a638f0bdaf207a82de583ebdd38c2fa7b290a8e862",
-  "sizeBytes": 519589231,
-  "notes": "NOVA Roleplay PC 128. Correção do login HTML em PCs com carregamento lento, seleção automática do monitor 1 e progresso de download e instalação em tempo real.",
-  "publishedAt": "2026-12-30T02:35:09.002Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build129/NOVA-Roleplay-PC-Setup-1.0.0-build129.exe",
+  "sha256": "d5822cbac6fffbacd97f9ac4106ef76dff86db08362925eeb5d23df55026cd8c",
+  "sizeBytes": 519589238,
+  "notes": "NOVA Roleplay PC 129. A versão instalada aparece no topo, ao lado das configurações.",
+  "publishedAt": "2026-12-30T02:56:05.715Z"
 }
