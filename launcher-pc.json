@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 127,
+  "build": 128,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build127/NOVA-Roleplay-PC-Setup-1.0.0-build127.exe",
-  "sha256": "e660a3536fa34f24234dce49d9ee6cdeabe37434642b05fece2320682629a15e",
-  "sizeBytes": 519582497,
-  "notes": "NOVA Roleplay PC 127. Hospital St. Fiacre, lojas Binco, comunidades e melhorias no mapa e na recuperação de downloads.",
-  "publishedAt": "2026-12-29T19:42:03.285Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build128/NOVA-Roleplay-PC-Setup-1.0.0-build128.exe",
+  "sha256": "f86cd186a1f30085661da6a638f0bdaf207a82de583ebdd38c2fa7b290a8e862",
+  "sizeBytes": 519589231,
+  "notes": "NOVA Roleplay PC 128. Correção do login HTML em PCs com carregamento lento, seleção automática do monitor 1 e progresso de download e instalação em tempo real.",
+  "publishedAt": "2026-12-30T02:35:09.002Z"
 }
