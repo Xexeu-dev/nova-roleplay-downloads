@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 129,
+  "build": 130,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build129/NOVA-Roleplay-PC-Setup-1.0.0-build129.exe",
-  "sha256": "d5822cbac6fffbacd97f9ac4106ef76dff86db08362925eeb5d23df55026cd8c",
-  "sizeBytes": 519589238,
-  "notes": "NOVA Roleplay PC 129. A versão instalada aparece no topo, ao lado das configurações.",
-  "publishedAt": "2026-12-30T02:56:05.715Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build130/NOVA-Roleplay-PC-Setup-1.0.0-build130.exe",
+  "sha256": "e8d5ac52f5a4967754a88fc5f74c44ad14979f563ccc96e87036eee87b817bda",
+  "sizeBytes": 520035229,
+  "notes": "NOVA Roleplay PC 130. Novo interior do Vanilla com dois pisos, camarotes, bar, escada curva e área VIP.",
+  "publishedAt": "2026-12-30T03:37:24.811Z"
 }
