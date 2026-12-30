@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 329,
+  "versionCode": 330,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build329/NOVA-ROLEPLAY.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build330/NOVA-ROLEPLAY.apk",
   "sizeBytes": 342284206,
-  "sha256": "74c67e83a2d821a6ac2c2eb4ef4566a28828f0dce7912316e439f97a7efea7e1",
+  "sha256": "386a5cb0eecbf5616953e3b22cb7c8a37f35a7a88db46cf1fafad1704ca5ea24",
   "mandatory": true,
-  "notes": "Nova Roleplay para Android 329. Corrige a instalação do mapa e dos personagens na versão oficial, inclui uma consulta de reserva para atualizações e mostra a versão ao lado das configurações.",
-  "publishedAt": "2026-12-30T16:54:25.184Z",
-  "minimumVersionCode": 329,
+  "notes": "Nova Roleplay para Android 330. Corrige a falha Modelo oficial inválido ao instalar as animações. Atualize por cima do aplicativo atual para aproveitar a data já baixada.",
+  "publishedAt": "2026-12-30T18:38:15.515Z",
+  "minimumVersionCode": 330,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build329",
+  "githubTag": "v4.6-build330",
   "githubAssetName": "NOVA-ROLEPLAY.apk"
 }
