@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 138,
+  "build": 139,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build138/NOVA-Roleplay-PC-Setup-1.0.0-build138.exe",
-  "sha256": "4cfa9dbd932f42f7b55d2437a118fd9c5c3f76f7859e5c1f1d536d3d9baeb3ee",
-  "sizeBytes": 532677922,
-  "notes": "NOVA Roleplay PC 138. Lojas, cenários e novas opções de vestuário.",
-  "publishedAt": "2026-12-31T14:58:19.511Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build139/NOVA-Roleplay-PC-Setup-1.0.0-build139.exe",
+  "sha256": "1a4dde638ef0aa4ab751a55742006cc86cf8f8674a4c5eab83dec86eabe54fd9",
+  "sizeBytes": 528997826,
+  "notes": "NOVA Roleplay PC 139. Correção do fechamento durante o carregamento da cidade.",
+  "publishedAt": "2026-12-31T18:31:32.328Z"
 }
