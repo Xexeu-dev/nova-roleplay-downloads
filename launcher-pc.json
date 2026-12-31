@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 135,
+  "build": 136,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build135/NOVA-Roleplay-PC-Setup-1.0.0-build135.exe",
-  "sha256": "3187cba9133887bac18522d2e7bbc2416fe951796950205a25423f4e4aed6662",
-  "sizeBytes": 529324324,
-  "notes": "NOVA Roleplay PC 135. Atualização de recursos da cidade.",
-  "publishedAt": "2026-12-31T12:13:02.726Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build136/NOVA-Roleplay-PC-Setup-1.0.0-build136.exe",
+  "sha256": "ed419dbdcc634426f175d84f357904a5167ec94946016de24a565ce6fb556e8c",
+  "sizeBytes": 529325236,
+  "notes": "NOVA Roleplay PC 136. Estabilidade de veículos e sincronização de personagens.",
+  "publishedAt": "2026-12-31T12:50:24.542Z"
 }
