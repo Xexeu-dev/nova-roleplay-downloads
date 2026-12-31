@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 136,
+  "build": 137,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build136/NOVA-Roleplay-PC-Setup-1.0.0-build136.exe",
-  "sha256": "ed419dbdcc634426f175d84f357904a5167ec94946016de24a565ce6fb556e8c",
-  "sizeBytes": 529325236,
-  "notes": "NOVA Roleplay PC 136. Estabilidade de veículos e sincronização de personagens.",
-  "publishedAt": "2026-12-31T12:50:24.542Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build137/NOVA-Roleplay-PC-Setup-1.0.0-build137.exe",
+  "sha256": "0771595d68a721babc6cbeab2dcf0b545915bf3cee6e59627454710747b6e9af",
+  "sizeBytes": 529327754,
+  "notes": "NOVA Roleplay PC 137. Download de recursos e carregamento de personagens.",
+  "publishedAt": "2026-12-31T13:07:25.199Z"
 }
