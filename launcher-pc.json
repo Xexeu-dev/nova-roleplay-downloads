@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 139,
+  "build": 140,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build139/NOVA-Roleplay-PC-Setup-1.0.0-build139.exe",
-  "sha256": "1a4dde638ef0aa4ab751a55742006cc86cf8f8674a4c5eab83dec86eabe54fd9",
-  "sizeBytes": 528997826,
-  "notes": "NOVA Roleplay PC 139. Correção do fechamento durante o carregamento da cidade.",
-  "publishedAt": "2026-12-31T18:31:32.328Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build140/NOVA-Roleplay-PC-Setup-1.0.0-build140.exe",
+  "sha256": "c670f5d13bbca3616134e82197752bf9267bdddb3f5e3c07e5ec8d132d937ce8",
+  "sizeBytes": 529002655,
+  "notes": "NOVA Roleplay PC 140. Ajustes na conexão do telefone, busca, favoritos e fila de músicas.",
+  "publishedAt": "2026-12-31T20:22:50.977Z"
 }
