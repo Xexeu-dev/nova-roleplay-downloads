@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 133,
+  "build": 134,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build133/NOVA-Roleplay-PC-Setup-1.0.0-build133.exe",
-  "sha256": "e381defec1263d3590cc37a7bc824e8f48888ebc43fbbf87bffe8ba35a6908e1",
-  "sizeBytes": 529206176,
-  "notes": "NOVA Roleplay PC 133. Atualização de recursos da cidade.",
-  "publishedAt": "2026-12-30T23:47:50.857Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build134/NOVA-Roleplay-PC-Setup-1.0.0-build134.exe",
+  "sha256": "e788209c6f28d6b09f83df0ecacf698948489afd5e049d408db0effd607dd801",
+  "sizeBytes": 529323759,
+  "notes": "NOVA Roleplay PC 134. Atualização de recursos da cidade.",
+  "publishedAt": "2026-12-31T11:19:34.430Z"
 }
