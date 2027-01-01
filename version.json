@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 341,
+  "versionCode": 342,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build341/NOVA-ROLEPLAY.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build342/NOVA-ROLEPLAY.apk",
   "sizeBytes": 403982862,
-  "sha256": "65842c4e1d30a841dcb193cdec739cca3a8711ee878a5d86ed74662894666ef7",
+  "sha256": "5ffd1b3ef3453043aca4ceda8db8cbb4ae9af1a8493c19cc8078ed5cbdca2589",
   "mandatory": true,
-  "notes": "Nova Roleplay Android 341. Mapas, correções visuais e downloads agrupados.",
-  "publishedAt": "2027-01-01T15:06:58.307Z",
-  "minimumVersionCode": 341,
+  "notes": "NOVA Roleplay Android 342. Melhorias na atualização, nova fonte de download e opção de abrir pelo navegador.",
+  "publishedAt": "2027-01-01T22:11:42.925Z",
+  "minimumVersionCode": 342,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build341",
+  "githubTag": "v4.6-build342",
   "githubAssetName": "NOVA-ROLEPLAY.apk"
 }
