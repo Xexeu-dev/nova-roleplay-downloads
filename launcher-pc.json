@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 140,
+  "build": 141,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build140/NOVA-Roleplay-PC-Setup-1.0.0-build140.exe",
-  "sha256": "c670f5d13bbca3616134e82197752bf9267bdddb3f5e3c07e5ec8d132d937ce8",
-  "sizeBytes": 529002655,
-  "notes": "NOVA Roleplay PC 140. Ajustes na conexão do telefone, busca, favoritos e fila de músicas.",
-  "publishedAt": "2026-12-31T20:22:50.977Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build141/NOVA-Roleplay-PC-Setup-1.0.0-build141.exe",
+  "sha256": "9f91d581eba12c84a39288bfff6ea7358b0a727a14fb26d63aa5b0a52754fb61",
+  "sizeBytes": 529002845,
+  "notes": "NOVA Roleplay PC 141. Desempenho e diagnóstico de FPS nas configurações.",
+  "publishedAt": "2027-01-01T12:29:42.728Z"
 }
