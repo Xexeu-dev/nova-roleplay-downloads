@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 144,
+  "build": 145,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build144/NOVA-Roleplay-PC-Setup-1.0.0-build144.exe",
-  "sha256": "c4c0f6ba913e17b86c6e526876cea0c30baf50e49cad8bb0f08088d8e6ab004c",
-  "sizeBytes": 529591727,
-  "notes": "NOVA Roleplay PC 144. Mapas, correções visuais e retomada de downloads.",
-  "publishedAt": "2027-01-01T15:05:47.182Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build145/NOVA-Roleplay-PC-Setup-1.0.0-build145.exe",
+  "sha256": "cf0a7ed24fdbb118b617154709bfa061b39e33ae0dca2e6c703b7188927b9b08",
+  "sizeBytes": 529744606,
+  "notes": "NOVA Roleplay PC 145. Carregamento integrado ao jogo e progresso dos arquivos no launcher.",
+  "publishedAt": "2027-01-01T22:58:42.624Z"
 }
