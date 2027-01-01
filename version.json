@@ -1,16 +1,16 @@
 {
   "packageName": "com.novaroleplay.game",
-  "versionCode": 338,
+  "versionCode": 339,
   "versionName": "4.6",
   "minimumVersionName": "4.4",
-  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build338/NOVA-ROLEPLAY.apk",
+  "downloadUrl": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/v4.6-build339/NOVA-ROLEPLAY.apk",
   "sizeBytes": 378939539,
-  "sha256": "d82852f052c081ea40ca2c4cfcc2513277b5b4a89ccaf87a68020d460ba8b9eb",
+  "sha256": "52bbc281858c11f231eba59c0994391149d69705f9ab0110e778203082162dac",
   "mandatory": true,
-  "notes": "Nova Roleplay Android 338. Ajustes na entrada da cidade e envio de diagnósticos de FPS pelo menu de configurações.",
-  "publishedAt": "2027-01-01T12:26:03.470Z",
-  "minimumVersionCode": 338,
+  "notes": "Nova Roleplay Android 339. Diagnósticos com número de confirmação e recuperação de envios pendentes.",
+  "publishedAt": "2027-01-01T13:17:09.976Z",
+  "minimumVersionCode": 339,
   "minVersionName": "4.4",
-  "githubTag": "v4.6-build338",
+  "githubTag": "v4.6-build339",
   "githubAssetName": "NOVA-ROLEPLAY.apk"
 }
