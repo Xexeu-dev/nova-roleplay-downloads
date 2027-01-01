@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "build": 141,
+  "build": 142,
   "version": "1.0.0",
-  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build141/NOVA-Roleplay-PC-Setup-1.0.0-build141.exe",
-  "sha256": "9f91d581eba12c84a39288bfff6ea7358b0a727a14fb26d63aa5b0a52754fb61",
-  "sizeBytes": 529002845,
-  "notes": "NOVA Roleplay PC 141. Desempenho e diagnóstico de FPS nas configurações.",
-  "publishedAt": "2027-01-01T12:29:42.728Z"
+  "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/pc-v1.0.0-build142/NOVA-Roleplay-PC-Setup-1.0.0-build142.exe",
+  "sha256": "2b9a0c2ba82beb12d7966ab29295ba1b4843fc517992c9e890bda3cf46309729",
+  "sizeBytes": 529004510,
+  "notes": "NOVA Roleplay PC 142. Boas-vindas aos novos personagens.",
+  "publishedAt": "2027-01-01T13:36:40.332Z"
 }
